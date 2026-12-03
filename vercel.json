@@ -141,5 +141,6 @@
         }
       ]
     }
-  ]
+  ],
+  "git": {"deploymentEnabled": false}
 }
