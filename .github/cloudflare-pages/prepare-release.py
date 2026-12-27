@@ -209,6 +209,8 @@ def main():
     publish_local(output, host)
     from local_facts import publish as publish_facts
     publish_facts(output, host)
+    from grade_answer import publish as publish_grades
+    publish_grades(output)
     print(f"Verified {urls:,} sitemap URLs and {len(assets):,} release files.")
 
 
